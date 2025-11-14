@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "neo4j-langchain-poc"
+version = "0.1.0"
+description = "Minimal FastAPI RAG server that wires Neo4j, LangChain, and Gemini for demo purposes."
+authors = [{name = "RAG Lab"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.111",
+  "uvicorn>=0.30",
+  "langchain>=0.2",
+  "langchain-community>=0.2",
+  "langchain-google-genai>=1.0.3",
+  "neo4j>=5.19",
+  "pypdf>=4.3",
+  "python-dotenv>=1.0",
+  "faiss-cpu>=1.7.4",  # Vector similarity search for hybrid RAG
+]
+
+[project.urls]
+homepage = "https://example.com/neo4j-langchain-poc"
+
+[tool.hatch.build.targets.wheel]
+packages = ["neo4j_langchain_poc"]
+
+[tool.hatch.build.targets.sdist]
+include = ["neo4j_langchain_poc", "README.md"]

@@ -1,0 +1,2590 @@
+[
+  {
+    "id": "movies",
+    "title": "Movies Knowledge Root",
+    "summary": "Umbrella node for notable feature films spanning genres, eras, and cultures.",
+    "source_url": "https://www.imdb.com/",
+    "tags": [
+      "movies",
+      "film",
+      "cinema"
+    ],
+    "relations": [
+      {
+        "type": "CONTAINS",
+        "target": "movie_inception",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_matrix",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_interstellar",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_godfather",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_pulp_fiction",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_dark_knight",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_parasite",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_spirited_away",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_titanic",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_endgame",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_la_la_land",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_mad_max_fury",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_shawshank",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_lotr_fellowship",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_fight_club",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_whiplash",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_get_out",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_coco",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_joker",
+        "description": "Root topic for this film."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "movie_blade_runner_2049",
+        "description": "Root topic for this film."
+      }
+    ]
+  },
+  {
+    "id": "movie_inception",
+    "title": "Inception (2010)",
+    "summary": "Christopher Nolan sci-fi heist film exploring dream layers, subconscious heists, and ambiguous reality.",
+    "source_url": "https://www.imdb.com/title/tt1375666/",
+    "tags": [
+      "sci-fi",
+      "heist",
+      "nolan",
+      "leonardo-dicaprio"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Classified as a modern science-fiction blockbuster."
+      },
+      {
+        "type": "SIMILAR_TO",
+        "target": "movie_matrix",
+        "description": "Both question the nature of reality through action-heavy sci-fi."
+      }
+    ]
+  },
+  {
+    "id": "movie_matrix",
+    "title": "The Matrix (1999)",
+    "summary": "Cyberpunk action film where hackers uncover reality as a simulated system controlled by machines.",
+    "source_url": "https://www.imdb.com/title/tt0133093/",
+    "tags": [
+      "sci-fi",
+      "cyberpunk",
+      "action",
+      "wachowski"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Foundational late-90s science-fiction action film."
+      },
+      {
+        "type": "INFLUENCED",
+        "target": "movie_inception",
+        "description": "Helped popularize reality-bending sci-fi aesthetics and philosophy."
+      }
+    ]
+  },
+  {
+    "id": "movie_interstellar",
+    "title": "Interstellar (2014)",
+    "summary": "Epic space drama about a dying Earth, wormholes, and a father seeking a future for his daughter.",
+    "source_url": "https://www.imdb.com/title/tt0816692/",
+    "tags": [
+      "sci-fi",
+      "space",
+      "nolan",
+      "drama"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "High-concept science-fiction drama."
+      },
+      {
+        "type": "THEMATIC_PAIR",
+        "target": "movie_inception",
+        "description": "Both explore time, memory, and love through complex narratives."
+      }
+    ]
+  },
+  {
+    "id": "movie_godfather",
+    "title": "The Godfather (1972)",
+    "summary": "Crime saga chronicling the Corleone family’s rise and moral decay within organized crime.",
+    "source_url": "https://www.imdb.com/title/tt0068646/",
+    "tags": [
+      "crime",
+      "drama",
+      "mafia",
+      "classic"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Iconic American crime drama film."
+      }
+    ]
+  },
+  {
+    "id": "movie_pulp_fiction",
+    "title": "Pulp Fiction (1994)",
+    "summary": "Nonlinear crime anthology weaving hitmen, a boxer, and LA lowlifes through dark humor and violence.",
+    "source_url": "https://www.imdb.com/title/tt0110912/",
+    "tags": [
+      "crime",
+      "dark-comedy",
+      "tarantino",
+      "cult"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Postmodern crime film with nonlinear storytelling."
+      }
+    ]
+  },
+  {
+    "id": "movie_dark_knight",
+    "title": "The Dark Knight (2008)",
+    "summary": "Gritty superhero film where Batman confronts the Joker’s escalating chaos in Gotham City.",
+    "source_url": "https://www.imdb.com/title/tt0468569/",
+    "tags": [
+      "superhero",
+      "crime",
+      "nolan",
+      "batman"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Seminal superhero crime thriller."
+      }
+    ]
+  },
+  {
+    "id": "movie_parasite",
+    "title": "Parasite (2019)",
+    "summary": "South Korean dark satire about class disparity as two families become dangerously entangled.",
+    "source_url": "https://www.imdb.com/title/tt6751668/",
+    "tags": [
+      "thriller",
+      "social-commentary",
+      "korean",
+      "oscar-winner"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Critically acclaimed social thriller."
+      }
+    ]
+  },
+  {
+    "id": "movie_spirited_away",
+    "title": "Spirited Away (2001)",
+    "summary": "Animated fantasy about a girl trapped in a spirit world bathhouse run by a witch.",
+    "source_url": "https://www.imdb.com/title/tt0245429/",
+    "tags": [
+      "animation",
+      "fantasy",
+      "ghibli",
+      "japanese"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Classic Japanese animated fantasy film."
+      }
+    ]
+  },
+  {
+    "id": "movie_titanic",
+    "title": "Titanic (1997)",
+    "summary": "Romantic tragedy aboard the ill-fated RMS Titanic following lovers from different social classes.",
+    "source_url": "https://www.imdb.com/title/tt0120338/",
+    "tags": [
+      "romance",
+      "disaster",
+      "historical",
+      "james-cameron"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Epic romance and disaster film."
+      }
+    ]
+  },
+  {
+    "id": "movie_endgame",
+    "title": "Avengers: Endgame (2019)",
+    "summary": "Culmination of the Infinity Saga where surviving heroes attempt to reverse Thanos’s snap.",
+    "source_url": "https://www.imdb.com/title/tt4154796/",
+    "tags": [
+      "superhero",
+      "marvel",
+      "ensemble",
+      "blockbuster"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Major Marvel Cinematic Universe crossover film."
+      }
+    ]
+  },
+  {
+    "id": "movie_la_la_land",
+    "title": "La La Land (2016)",
+    "summary": "Modern musical romance between an aspiring actress and jazz pianist in Los Angeles.",
+    "source_url": "https://www.imdb.com/title/tt3783958/",
+    "tags": [
+      "musical",
+      "romance",
+      "drama",
+      "la"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Contemporary Hollywood musical film."
+      }
+    ]
+  },
+  {
+    "id": "movie_mad_max_fury",
+    "title": "Mad Max: Fury Road (2015)",
+    "summary": "Post-apocalyptic chase film where Max teams with Furiosa to free enslaved wives.",
+    "source_url": "https://www.imdb.com/title/tt1392190/",
+    "tags": [
+      "action",
+      "post-apocalyptic",
+      "australian",
+      "car-chase"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "High-octane action film focused on vehicular combat."
+      }
+    ]
+  },
+  {
+    "id": "movie_shawshank",
+    "title": "The Shawshank Redemption (1994)",
+    "summary": "Story of hope and friendship between two inmates over decades in a harsh prison.",
+    "source_url": "https://www.imdb.com/title/tt0111161/",
+    "tags": [
+      "drama",
+      "prison",
+      "adaptation",
+      "classic"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Highly rated prison drama film."
+      }
+    ]
+  },
+  {
+    "id": "movie_lotr_fellowship",
+    "title": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+    "summary": "First installment where a hobbit begins a quest to destroy the One Ring.",
+    "source_url": "https://www.imdb.com/title/tt0120737/",
+    "tags": [
+      "fantasy",
+      "epic",
+      "tolkien",
+      "middle-earth"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Epic fantasy adaptation of Tolkien’s work."
+      }
+    ]
+  },
+  {
+    "id": "movie_fight_club",
+    "title": "Fight Club (1999)",
+    "summary": "An insomniac office worker forms an underground fight club leading to anarchic chaos.",
+    "source_url": "https://www.imdb.com/title/tt0137523/",
+    "tags": [
+      "drama",
+      "psychological",
+      "cult",
+      "fincher"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Cult psychological drama film."
+      }
+    ]
+  },
+  {
+    "id": "movie_whiplash",
+    "title": "Whiplash (2014)",
+    "summary": "Intense drama about a jazz drummer and his abusive, perfectionist instructor.",
+    "source_url": "https://www.imdb.com/title/tt2582802/",
+    "tags": [
+      "drama",
+      "music",
+      "jazz",
+      "intense"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Music-focused psychological drama."
+      }
+    ]
+  },
+  {
+    "id": "movie_get_out",
+    "title": "Get Out (2017)",
+    "summary": "Horror satire where a Black man uncovers disturbing secrets visiting his girlfriend’s family.",
+    "source_url": "https://www.imdb.com/title/tt5052448/",
+    "tags": [
+      "horror",
+      "thriller",
+      "satire",
+      "social-commentary"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Social horror film critiquing racism."
+      }
+    ]
+  },
+  {
+    "id": "movie_coco",
+    "title": "Coco (2017)",
+    "summary": "Pixar animation about a boy entering the Land of the Dead to pursue music.",
+    "source_url": "https://www.imdb.com/title/tt2380307/",
+    "tags": [
+      "animation",
+      "family",
+      "pixar",
+      "mexico"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Family animated film celebrating Mexican culture."
+      }
+    ]
+  },
+  {
+    "id": "movie_joker",
+    "title": "Joker (2019)",
+    "summary": "Character study of Arthur Fleck’s descent into madness in a grim Gotham City.",
+    "source_url": "https://www.imdb.com/title/tt7286456/",
+    "tags": [
+      "drama",
+      "psychological",
+      "dc",
+      "villain-origin"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Standalone villain origin film."
+      }
+    ]
+  },
+  {
+    "id": "movie_blade_runner_2049",
+    "title": "Blade Runner 2049 (2017)",
+    "summary": "Neo-noir sci-fi where a new blade runner uncovers a secret with huge societal implications.",
+    "source_url": "https://www.imdb.com/title/tt1856101/",
+    "tags": [
+      "sci-fi",
+      "neo-noir",
+      "cyberpunk",
+      "sequel"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Visually rich science-fiction neo-noir film."
+      }
+    ]
+  },
+  {
+    "id": "music",
+    "title": "Music Knowledge Root",
+    "summary": "Umbrella node for notable artists, bands, and popular music catalogs.",
+    "source_url": "https://www.allmusic.com/",
+    "tags": [
+      "music",
+      "artists",
+      "albums"
+    ],
+    "relations": [
+      {
+        "type": "CONTAINS",
+        "target": "music_beatles",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_taylor_swift",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_kendrick_lamar",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_bts",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_billie_eilish",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_drake",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_ed_sheeran",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_beyonce",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_coldplay",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_radiohead",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_daft_punk",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_adele",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_eminem",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_kanye_west",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_metallica",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_arctic_monkeys",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_bruno_mars",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_dua_lipa",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_weeknd",
+        "description": "Root topic for this artist."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "music_olivia_rodrigo",
+        "description": "Root topic for this artist."
+      }
+    ]
+  },
+  {
+    "id": "music_beatles",
+    "title": "The Beatles",
+    "summary": "British rock band whose 1960s catalog reshaped pop songwriting and studio production.",
+    "source_url": "https://www.thebeatles.com/",
+    "tags": [
+      "rock",
+      "classic-rock",
+      "british",
+      "band"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Foundational classic rock group."
+      }
+    ]
+  },
+  {
+    "id": "music_taylor_swift",
+    "title": "Taylor Swift",
+    "summary": "Singer-songwriter known for narrative lyrics spanning country roots to pop and indie.",
+    "source_url": "https://www.taylorswift.com/",
+    "tags": [
+      "pop",
+      "country",
+      "songwriter",
+      "eras-tour"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Major modern pop and country crossover artist."
+      }
+    ]
+  },
+  {
+    "id": "music_kendrick_lamar",
+    "title": "Kendrick Lamar",
+    "summary": "Rapper acclaimed for concept albums about identity, politics, and life in Compton.",
+    "source_url": "https://www.kendricklamar.com/",
+    "tags": [
+      "hip-hop",
+      "rap",
+      "conscious-rap",
+      "pulitzer"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Key figure in modern conscious hip-hop."
+      }
+    ]
+  },
+  {
+    "id": "music_bts",
+    "title": "BTS",
+    "summary": "South Korean boy band blending pop, hip-hop, and dance with global fandom.",
+    "source_url": "https://ibighit.com/bts/eng/",
+    "tags": [
+      "k-pop",
+      "boy-band",
+      "korean",
+      "global"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Leading K-pop group with worldwide impact."
+      }
+    ]
+  },
+  {
+    "id": "music_billie_eilish",
+    "title": "Billie Eilish",
+    "summary": "Pop artist known for whispery vocals, dark aesthetics, and home-produced tracks.",
+    "source_url": "https://www.billieeilish.com/",
+    "tags": [
+      "pop",
+      "alternative",
+      "gen-z",
+      "singer-songwriter"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Gen Z pop icon with minimalist production style."
+      }
+    ]
+  },
+  {
+    "id": "music_drake",
+    "title": "Drake",
+    "summary": "Toronto rapper-singer blending rap, R&B, and pop in chart-dominating releases.",
+    "source_url": "https://drakerelated.com/",
+    "tags": [
+      "hip-hop",
+      "rap",
+      "rnb",
+      "canadian"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "One of the most commercially successful hip-hop artists."
+      }
+    ]
+  },
+  {
+    "id": "music_ed_sheeran",
+    "title": "Ed Sheeran",
+    "summary": "British singer-songwriter known for acoustic pop ballads and loop-based live shows.",
+    "source_url": "https://www.edsheeran.com/",
+    "tags": [
+      "pop",
+      "acoustic",
+      "singer-songwriter",
+      "british"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Mainstream pop and acoustic songwriter."
+      }
+    ]
+  },
+  {
+    "id": "music_beyonce",
+    "title": "Beyoncé",
+    "summary": "R&B and pop superstar blending powerhouse vocals, visual albums, and cultural commentary.",
+    "source_url": "https://www.beyonce.com/",
+    "tags": [
+      "rnb",
+      "pop",
+      "visual-albums",
+      "icon"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Influential R&B and pop artist with major cultural impact."
+      }
+    ]
+  },
+  {
+    "id": "music_coldplay",
+    "title": "Coldplay",
+    "summary": "British band evolving from mellow rock to stadium-scale pop and electronic sounds.",
+    "source_url": "https://www.coldplay.com/",
+    "tags": [
+      "rock",
+      "alternative",
+      "pop-rock",
+      "british"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Globally popular British rock and pop band."
+      }
+    ]
+  },
+  {
+    "id": "music_radiohead",
+    "title": "Radiohead",
+    "summary": "Alternative band known for experimental rock, electronic influences, and concept albums.",
+    "source_url": "https://www.radiohead.com/",
+    "tags": [
+      "alternative-rock",
+      "experimental",
+      "british",
+      "band"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Innovative alternative rock band."
+      }
+    ]
+  },
+  {
+    "id": "music_daft_punk",
+    "title": "Daft Punk",
+    "summary": "French electronic duo behind influential house and disco-inspired dance records.",
+    "source_url": "https://www.youtube.com/user/daftpunkalive",
+    "tags": [
+      "electronic",
+      "house",
+      "french",
+      "duo"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Key act in French house and electronic music."
+      }
+    ]
+  },
+  {
+    "id": "music_adele",
+    "title": "Adele",
+    "summary": "British singer famed for soulful ballads about heartbreak and personal growth.",
+    "source_url": "https://www.adele.com/",
+    "tags": [
+      "soul",
+      "pop",
+      "ballads",
+      "british"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Chart-topping vocalist in pop and soul."
+      }
+    ]
+  },
+  {
+    "id": "music_eminem",
+    "title": "Eminem",
+    "summary": "Detroit rapper known for technical lyricism, alter egos, and controversial storytelling.",
+    "source_url": "https://www.eminem.com/",
+    "tags": [
+      "hip-hop",
+      "rap",
+      "battle-rap",
+      "detroit"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Highly influential rapper in mainstream hip-hop."
+      }
+    ]
+  },
+  {
+    "id": "music_kanye_west",
+    "title": "Kanye West",
+    "summary": "Producer-rapper whose albums pushed boundaries of hip-hop production and genre mixing.",
+    "source_url": "https://www.kanyewest.com/",
+    "tags": [
+      "hip-hop",
+      "producer",
+      "experimental",
+      "chicago"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Boundary-pushing hip-hop artist and producer."
+      }
+    ]
+  },
+  {
+    "id": "music_metallica",
+    "title": "Metallica",
+    "summary": "American heavy metal band famous for aggressive riffs and long, complex compositions.",
+    "source_url": "https://www.metallica.com/",
+    "tags": [
+      "metal",
+      "thrash",
+      "rock",
+      "band"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "One of the big four thrash metal bands."
+      }
+    ]
+  },
+  {
+    "id": "music_arctic_monkeys",
+    "title": "Arctic Monkeys",
+    "summary": "British indie rock band evolving from garage energy to loungey, conceptual records.",
+    "source_url": "https://www.arcticmonkeys.com/",
+    "tags": [
+      "indie-rock",
+      "alternative",
+      "british",
+      "band"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Influential 2000s indie rock band."
+      }
+    ]
+  },
+  {
+    "id": "music_bruno_mars",
+    "title": "Bruno Mars",
+    "summary": "Pop and R&B artist drawing on funk, soul, and retro influences for danceable hits.",
+    "source_url": "https://www.brunomars.com/",
+    "tags": [
+      "pop",
+      "funk",
+      "rnb",
+      "performer"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Versatile pop and R&B entertainer."
+      }
+    ]
+  },
+  {
+    "id": "music_dua_lipa",
+    "title": "Dua Lipa",
+    "summary": "Pop singer known for dance-pop bangers and a retro-inspired disco sound.",
+    "source_url": "https://www.dualipa.com/",
+    "tags": [
+      "pop",
+      "dance-pop",
+      "disco",
+      "gen-z"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Modern dance-pop artist with disco influences."
+      }
+    ]
+  },
+  {
+    "id": "music_weeknd",
+    "title": "The Weeknd",
+    "summary": "Canadian artist blending dark R&B, pop, and synthwave aesthetics in concept records.",
+    "source_url": "https://www.theweeknd.com/",
+    "tags": [
+      "rnb",
+      "pop",
+      "synthwave",
+      "canadian"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Key figure in alternative R&B and pop."
+      }
+    ]
+  },
+  {
+    "id": "music_olivia_rodrigo",
+    "title": "Olivia Rodrigo",
+    "summary": "Singer-songwriter delivering pop-rock breakup anthems with diary-style lyrics.",
+    "source_url": "https://www.oliviarodrigo.com/",
+    "tags": [
+      "pop",
+      "pop-rock",
+      "gen-z",
+      "songwriter"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Gen Z pop-rock artist with confessional writing."
+      }
+    ]
+  },
+  {
+    "id": "cars",
+    "title": "Cars Knowledge Root",
+    "summary": "Umbrella node for notable consumer vehicles across segments and powertrains.",
+    "source_url": "https://www.caranddriver.com/",
+    "tags": [
+      "cars",
+      "vehicles",
+      "automotive"
+    ],
+    "relations": [
+      {
+        "type": "CONTAINS",
+        "target": "car_tesla_model_s",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_toyota_corolla",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_ford_f150",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_honda_civic",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_bmw_3_series",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_mercedes_s_class",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_porsche_911",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_vw_golf",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_audi_a4",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_chevy_corvette",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_jeep_wrangler",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_subaru_outback",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_nissan_leaf",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_ford_mustang",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_toyota_prius",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_hyundai_ioniq5",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_kia_ev6",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_bmw_i3",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_rivian_r1t",
+        "description": "Root topic for this vehicle."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "car_lucid_air",
+        "description": "Root topic for this vehicle."
+      }
+    ]
+  },
+  {
+    "id": "car_tesla_model_s",
+    "title": "Tesla Model S",
+    "summary": "Premium all-electric sedan known for long range, over-the-air updates, and fast acceleration.",
+    "source_url": "https://www.tesla.com/models",
+    "tags": [
+      "electric",
+      "sedan",
+      "luxury",
+      "ev"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Flagship electric luxury sedan."
+      }
+    ]
+  },
+  {
+    "id": "car_toyota_corolla",
+    "title": "Toyota Corolla",
+    "summary": "Compact car famous for reliability, efficiency, and global mass-market appeal.",
+    "source_url": "https://www.toyota.com/corolla/",
+    "tags": [
+      "compact",
+      "gasoline",
+      "reliable",
+      "toyota"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Best-selling compact car worldwide."
+      }
+    ]
+  },
+  {
+    "id": "car_ford_f150",
+    "title": "Ford F-150",
+    "summary": "Full-size pickup truck dominating North American sales with work and lifestyle trims.",
+    "source_url": "https://www.ford.com/trucks/f150/",
+    "tags": [
+      "pickup",
+      "truck",
+      "ford",
+      "light-duty"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Top-selling full-size pickup truck."
+      }
+    ]
+  },
+  {
+    "id": "car_honda_civic",
+    "title": "Honda Civic",
+    "summary": "Compact car line offering efficient daily drivers and sporty performance variants.",
+    "source_url": "https://automobiles.honda.com/civic-sedan",
+    "tags": [
+      "compact",
+      "honda",
+      "economy",
+      "sporty"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Popular compact car with performance trims."
+      }
+    ]
+  },
+  {
+    "id": "car_bmw_3_series",
+    "title": "BMW 3 Series",
+    "summary": "Sport sedan balancing luxury with engaging rear-wheel-drive handling.",
+    "source_url": "https://www.bmwusa.com/vehicles/3-series.html",
+    "tags": [
+      "sedan",
+      "luxury",
+      "sport-sedan",
+      "bmw"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Benchmark compact luxury sports sedan."
+      }
+    ]
+  },
+  {
+    "id": "car_mercedes_s_class",
+    "title": "Mercedes-Benz S-Class",
+    "summary": "Flagship luxury sedan showcasing advanced comfort, technology, and safety features.",
+    "source_url": "https://www.mbusa.com/en/vehicles/class/s-class/sedan",
+    "tags": [
+      "luxury",
+      "sedan",
+      "flagship",
+      "mercedes"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "High-end luxury sedan benchmark."
+      }
+    ]
+  },
+  {
+    "id": "car_porsche_911",
+    "title": "Porsche 911",
+    "summary": "Iconic rear-engined sports car with decades of performance evolution.",
+    "source_url": "https://www.porsche.com/international/models/911/",
+    "tags": [
+      "sports-car",
+      "performance",
+      "porsche",
+      "coupe"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Legendary high-performance sports car."
+      }
+    ]
+  },
+  {
+    "id": "car_vw_golf",
+    "title": "Volkswagen Golf",
+    "summary": "Compact hatchback offering practical packaging and hot hatch performance trims.",
+    "source_url": "https://www.vw.com/en/models/golf-gti.html",
+    "tags": [
+      "hatchback",
+      "compact",
+      "vw",
+      "hot-hatch"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Versatile compact hatchback platform."
+      }
+    ]
+  },
+  {
+    "id": "car_audi_a4",
+    "title": "Audi A4",
+    "summary": "Compact luxury sedan with refined cabins and available Quattro all-wheel drive.",
+    "source_url": "https://www.audiusa.com/us/web/en/models/a4/a4-sedan/2024/overview.html",
+    "tags": [
+      "sedan",
+      "luxury",
+      "audi",
+      "awd"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Compact luxury sedan competitor."
+      }
+    ]
+  },
+  {
+    "id": "car_chevy_corvette",
+    "title": "Chevrolet Corvette",
+    "summary": "American sports car recently adopting a mid-engine layout for supercar-level performance.",
+    "source_url": "https://www.chevrolet.com/performance/corvette",
+    "tags": [
+      "sports-car",
+      "chevrolet",
+      "performance",
+      "coupe"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Flagship American performance coupe."
+      }
+    ]
+  },
+  {
+    "id": "car_jeep_wrangler",
+    "title": "Jeep Wrangler",
+    "summary": "Off-road SUV with rugged design, removable doors, and strong trail capability.",
+    "source_url": "https://www.jeep.com/wrangler.html",
+    "tags": [
+      "suv",
+      "off-road",
+      "jeep",
+      "4x4"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Iconic off-road focused SUV."
+      }
+    ]
+  },
+  {
+    "id": "car_subaru_outback",
+    "title": "Subaru Outback",
+    "summary": "Raised wagon with standard all-wheel drive targeting outdoorsy, practical buyers.",
+    "source_url": "https://www.subaru.com/vehicles/outback.html",
+    "tags": [
+      "wagon",
+      "crossover",
+      "subaru",
+      "awd"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Adventure-oriented wagon-crossover."
+      }
+    ]
+  },
+  {
+    "id": "car_nissan_leaf",
+    "title": "Nissan Leaf",
+    "summary": "Early mass-market electric hatchback for urban commuting and short-range driving.",
+    "source_url": "https://www.nissanusa.com/vehicles/electric-cars/leaf.html",
+    "tags": [
+      "electric",
+      "hatchback",
+      "ev",
+      "nissan"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Pioneering affordable electric vehicle."
+      }
+    ]
+  },
+  {
+    "id": "car_ford_mustang",
+    "title": "Ford Mustang",
+    "summary": "American pony car offering accessible performance and muscle car styling.",
+    "source_url": "https://www.ford.com/cars/mustang/",
+    "tags": [
+      "coupe",
+      "muscle-car",
+      "ford",
+      "performance"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Classic American pony car."
+      }
+    ]
+  },
+  {
+    "id": "car_toyota_prius",
+    "title": "Toyota Prius",
+    "summary": "Hybrid hatchback that popularized fuel-saving gasoline-electric powertrains.",
+    "source_url": "https://www.toyota.com/prius/",
+    "tags": [
+      "hybrid",
+      "hatchback",
+      "toyota",
+      "efficient"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Mainstream hybrid efficiency pioneer."
+      }
+    ]
+  },
+  {
+    "id": "car_hyundai_ioniq5",
+    "title": "Hyundai Ioniq 5",
+    "summary": "All-electric crossover with retro-futuristic styling and fast charging capability.",
+    "source_url": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5",
+    "tags": [
+      "electric",
+      "crossover",
+      "ev",
+      "hyundai"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Modern EV crossover on Hyundai’s dedicated platform."
+      }
+    ]
+  },
+  {
+    "id": "car_kia_ev6",
+    "title": "Kia EV6",
+    "summary": "Sporty electric crossover sharing E-GMP platform with long range options.",
+    "source_url": "https://www.kia.com/us/en/ev6",
+    "tags": [
+      "electric",
+      "crossover",
+      "ev",
+      "kia"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Electric crossover sibling to Hyundai Ioniq 5."
+      }
+    ]
+  },
+  {
+    "id": "car_bmw_i3",
+    "title": "BMW i3",
+    "summary": "Compact electric city car with carbon fiber structure and optional range extender.",
+    "source_url": "https://www.bmwusa.com/vehicles/bmwi/i3.html",
+    "tags": [
+      "electric",
+      "city-car",
+      "bmw",
+      "ev"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Early premium compact electric car."
+      }
+    ]
+  },
+  {
+    "id": "car_rivian_r1t",
+    "title": "Rivian R1T",
+    "summary": "Electric adventure pickup with quad-motor options and off-road focus.",
+    "source_url": "https://rivian.com/r1t",
+    "tags": [
+      "electric",
+      "pickup",
+      "ev",
+      "off-road"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Electric lifestyle pickup aimed at outdoor use."
+      }
+    ]
+  },
+  {
+    "id": "car_lucid_air",
+    "title": "Lucid Air",
+    "summary": "Luxury electric sedan emphasizing high efficiency, long range, and strong performance.",
+    "source_url": "https://www.lucidmotors.com/air",
+    "tags": [
+      "electric",
+      "luxury",
+      "sedan",
+      "ev"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Premium long-range electric luxury sedan."
+      }
+    ]
+  },
+  {
+    "id": "tag_movies_sci_fi",
+    "title": "Sci-Fi Movies",
+    "summary": "Cluster of science-fiction films that explore speculative technology, alternate realities, or future worlds.",
+    "source_url": "https://www.imdb.com/search/title/?genres=sci-fi",
+    "tags": [
+      "movies",
+      "genre",
+      "sci-fi"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Genre node under movies."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_inception",
+        "description": "Dream-layer sci-fi heist."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_matrix",
+        "description": "Simulation-based sci-fi action."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_interstellar",
+        "description": "Space and relativity sci-fi."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_blade_runner_2049",
+        "description": "Neo-noir cyberpunk sci-fi."
+      }
+    ]
+  },
+  {
+    "id": "tag_movies_drama",
+    "title": "Drama Movies",
+    "summary": "Emotionally driven films focusing on character development and realistic conflicts.",
+    "source_url": "https://www.imdb.com/search/title/?genres=drama",
+    "tags": [
+      "movies",
+      "genre",
+      "drama"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Genre node under movies."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_godfather",
+        "description": "Crime family drama."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_shawshank",
+        "description": "Prison-focused character drama."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_whiplash",
+        "description": "Intense mentor–student drama."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_joker",
+        "description": "Psychological character study."
+      }
+    ]
+  },
+  {
+    "id": "tag_movies_animation",
+    "title": "Animated Movies",
+    "summary": "Feature films primarily created using animation, often appealing to family audiences.",
+    "source_url": "https://www.imdb.com/search/title/?title_type=feature&genres=animation",
+    "tags": [
+      "movies",
+      "genre",
+      "animation"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Format/genre node under movies."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_spirited_away",
+        "description": "Hand-drawn fantasy animation."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_coco",
+        "description": "CG family adventure animation."
+      }
+    ]
+  },
+  {
+    "id": "tag_movies_superhero",
+    "title": "Superhero Movies",
+    "summary": "Films centered around comic-book-style heroes with extraordinary abilities.",
+    "source_url": "https://www.imdb.com/search/title/?keywords=superhero",
+    "tags": [
+      "movies",
+      "genre",
+      "superhero"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Genre node under movies."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_dark_knight",
+        "description": "Gritty Batman adaptation."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_endgame",
+        "description": "Ensemble Marvel team-up film."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_joker",
+        "description": "Villain-origin story tied to superhero canon."
+      }
+    ]
+  },
+  {
+    "id": "tag_movies_thriller",
+    "title": "Thriller & Horror Movies",
+    "summary": "Films designed to create tension, suspense, or fear through psychological or physical peril.",
+    "source_url": "https://www.imdb.com/search/title/?genres=thriller,horror",
+    "tags": [
+      "movies",
+      "genre",
+      "thriller",
+      "horror"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "movies",
+        "description": "Genre node under movies."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_parasite",
+        "description": "Social thriller with class tension."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_get_out",
+        "description": "Social horror-thriller."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "movie_mad_max_fury",
+        "description": "High-tension action-thriller."
+      }
+    ]
+  },
+  {
+    "id": "tag_music_pop",
+    "title": "Pop Artists",
+    "summary": "Mainstream pop performers focused on catchy melodies and broad radio appeal.",
+    "source_url": "https://www.allmusic.com/genre/pop-ma0000002619",
+    "tags": [
+      "music",
+      "genre",
+      "pop"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Genre node under music."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_taylor_swift",
+        "description": "Pop and country crossover star."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_billie_eilish",
+        "description": "Alt-leaning pop artist."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_ed_sheeran",
+        "description": "Acoustic-oriented pop songwriter."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_dua_lipa",
+        "description": "Dance-oriented pop singer."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_bruno_mars",
+        "description": "Pop performer with funk/soul influences."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_olivia_rodrigo",
+        "description": "Pop-rock oriented Gen Z artist."
+      }
+    ]
+  },
+  {
+    "id": "tag_music_rock",
+    "title": "Rock & Alternative Bands",
+    "summary": "Artists rooted in rock instrumentation, from classic rock to modern alternative.",
+    "source_url": "https://www.allmusic.com/genre/rock-ma0000002809",
+    "tags": [
+      "music",
+      "genre",
+      "rock",
+      "alternative"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Genre node under music."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_beatles",
+        "description": "Classic rock pioneers."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_coldplay",
+        "description": "Modern pop-rock band."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_radiohead",
+        "description": "Experimental alternative rock band."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_metallica",
+        "description": "Heavy metal/thrash variant of rock."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_arctic_monkeys",
+        "description": "Indie rock band."
+      }
+    ]
+  },
+  {
+    "id": "tag_music_hip_hop",
+    "title": "Hip-Hop & Rap Artists",
+    "summary": "Rappers and hip-hop acts focusing on lyricism, rhythm, and beat-driven production.",
+    "source_url": "https://www.allmusic.com/genre/rap-ma0000002871",
+    "tags": [
+      "music",
+      "genre",
+      "hip-hop",
+      "rap"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Genre node under music."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_kendrick_lamar",
+        "description": "Conscious rap and concept albums."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_drake",
+        "description": "Melodic rap and pop-rap."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_eminem",
+        "description": "Technically focused battle rap style."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_kanye_west",
+        "description": "Producer-rapper with experimental tendencies."
+      }
+    ]
+  },
+  {
+    "id": "tag_music_rnb",
+    "title": "R&B & Soul Artists",
+    "summary": "Artists rooted in rhythm & blues, soul, and smooth vocal-driven music.",
+    "source_url": "https://www.allmusic.com/genre/r-b-ma0000002802",
+    "tags": [
+      "music",
+      "genre",
+      "rnb",
+      "soul"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Genre node under music."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_beyonce",
+        "description": "R&B and pop crossover icon."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_adele",
+        "description": "Soulful ballad-oriented vocalist."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_bruno_mars",
+        "description": "R&B and funk influences."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_weeknd",
+        "description": "Alt-R&B with synthwave vibes."
+      }
+    ]
+  },
+  {
+    "id": "tag_music_electronic",
+    "title": "Electronic & Dance Acts",
+    "summary": "Artists centered around synthesizers, drum machines, and club-focused production.",
+    "source_url": "https://www.allmusic.com/genre/electronic-ma0000002572",
+    "tags": [
+      "music",
+      "genre",
+      "electronic",
+      "dance"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "music",
+        "description": "Genre node under music."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_daft_punk",
+        "description": "French house and electronic duo."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_dua_lipa",
+        "description": "Pop with strong dance/electronic production."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "music_weeknd",
+        "description": "R&B blended with synth-heavy production."
+      }
+    ]
+  },
+  {
+    "id": "tag_cars_electric",
+    "title": "Electric Vehicles (EVs)",
+    "summary": "Cars powered solely by electric motors and batteries, often focused on efficiency and low emissions.",
+    "source_url": "https://www.caranddriver.com/features/g15377627/best-electric-cars-evs/",
+    "tags": [
+      "cars",
+      "powertrain",
+      "electric",
+      "ev"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Powertrain node under cars."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_tesla_model_s",
+        "description": "Premium long-range EV sedan."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_nissan_leaf",
+        "description": "Affordable commuter EV hatchback."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_hyundai_ioniq5",
+        "description": "Electric crossover on dedicated EV platform."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_kia_ev6",
+        "description": "Sporty EV crossover."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_bmw_i3",
+        "description": "Compact city-focused EV."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_rivian_r1t",
+        "description": "Electric adventure pickup."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_lucid_air",
+        "description": "Luxury long-range EV sedan."
+      }
+    ]
+  },
+  {
+    "id": "tag_cars_hybrid",
+    "title": "Hybrid Vehicles",
+    "summary": "Cars combining internal combustion engines with electric motors to improve efficiency.",
+    "source_url": "https://www.fueleconomy.gov/feg/hybrid.jsp",
+    "tags": [
+      "cars",
+      "powertrain",
+      "hybrid"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Powertrain node under cars."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_toyota_prius",
+        "description": "Mainstream dedicated hybrid hatchback."
+      }
+    ]
+  },
+  {
+    "id": "tag_cars_sedan",
+    "title": "Sedans",
+    "summary": "Passenger cars with a three-box layout emphasizing comfort and on-road refinement.",
+    "source_url": "https://www.caranddriver.com/features/g15378524/best-sedans/",
+    "tags": [
+      "cars",
+      "body-style",
+      "sedan"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Body-style node under cars."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_tesla_model_s",
+        "description": "Electric luxury sedan."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_toyota_corolla",
+        "description": "Mass-market compact sedan."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_honda_civic",
+        "description": "Compact sedan with sporty trims."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_bmw_3_series",
+        "description": "Compact luxury sport sedan."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_mercedes_s_class",
+        "description": "Full-size flagship luxury sedan."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_audi_a4",
+        "description": "Compact luxury sedan with AWD options."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_lucid_air",
+        "description": "Electric luxury sedan."
+      }
+    ]
+  },
+  {
+    "id": "tag_cars_suv",
+    "title": "SUVs & Crossovers",
+    "summary": "Sport utility vehicles and crossovers with higher ride height and versatile cargo space.",
+    "source_url": "https://www.caranddriver.com/features/g27227125/best-suvs/",
+    "tags": [
+      "cars",
+      "body-style",
+      "suv",
+      "crossover"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Body-style node under cars."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_jeep_wrangler",
+        "description": "Off-road oriented SUV."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_subaru_outback",
+        "description": "Raised wagon/crossover."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_hyundai_ioniq5",
+        "description": "Electric crossover SUV."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_kia_ev6",
+        "description": "Sporty electric crossover."
+      }
+    ]
+  },
+  {
+    "id": "tag_cars_sports",
+    "title": "Sports & Performance Cars",
+    "summary": "Vehicles prioritized around performance, handling, and speed over pure practicality.",
+    "source_url": "https://www.caranddriver.com/features/g15378550/best-sports-cars/",
+    "tags": [
+      "cars",
+      "body-style",
+      "sports-car",
+      "performance"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "cars",
+        "description": "Performance-focused node under cars."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_porsche_911",
+        "description": "Iconic rear-engined sports car."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_chevy_corvette",
+        "description": "Mid-engine American sports car."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "car_ford_mustang",
+        "description": "Pony car with performance trims."
+      }
+    ]
+  },
+  {
+    "id": "transportation",
+    "title": "Transportation Knowledge Root",
+    "summary": "Umbrella node for various modes of transportation including trains, planes, ships, and other vehicles.",
+    "source_url": "https://www.transportation.gov/",
+    "tags": [
+      "transportation",
+      "vehicles",
+      "travel",
+      "logistics"
+    ],
+    "relations": [
+      {
+        "type": "CONTAINS",
+        "target": "train_shinkansen",
+        "description": "Root topic for this train."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "train_tgv",
+        "description": "Root topic for this train."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "train_ice",
+        "description": "Root topic for this train."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "train_maglev",
+        "description": "Root topic for this train."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "plane_boeing_787",
+        "description": "Root topic for this aircraft."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "plane_airbus_a350",
+        "description": "Root topic for this aircraft."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "plane_concorde",
+        "description": "Root topic for this aircraft."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "ship_titanic",
+        "description": "Root topic for this ship."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "ship_queen_mary",
+        "description": "Root topic for this ship."
+      },
+      {
+        "type": "CONTAINS",
+        "target": "submarine_nuclear",
+        "description": "Root topic for this submarine."
+      }
+    ]
+  },
+  {
+    "id": "train_shinkansen",
+    "title": "Shinkansen Bullet Train",
+    "summary": "Japan's high-speed rail network reaching speeds up to 320 km/h, revolutionizing intercity travel since 1964.",
+    "source_url": "https://www.jreast.co.jp/e/shinkansen/",
+    "tags": [
+      "train",
+      "high-speed",
+      "japanese",
+      "rail",
+      "efficient"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "High-speed rail under transportation."
+      },
+      {
+        "type": "SIMILAR_TO",
+        "target": "train_tgv",
+        "description": "Both are pioneering high-speed rail systems."
+      },
+      {
+        "type": "SIMILAR_TO",
+        "target": "train_ice",
+        "description": "European counterpart to Japanese high-speed rail."
+      },
+      {
+        "type": "INFLUENCED",
+        "target": "train_maglev",
+        "description": "Shinkansen technology influenced maglev development."
+      }
+    ]
+  },
+  {
+    "id": "train_tgv",
+    "title": "TGV (Train à Grande Vitesse)",
+    "summary": "France's high-speed train service holding the world speed record for conventional trains at 574.8 km/h.",
+    "source_url": "https://www.sncf-connect.com/en-en/tgv",
+    "tags": [
+      "train",
+      "high-speed",
+      "french",
+      "rail",
+      "record-holder"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "High-speed rail under transportation."
+      },
+      {
+        "type": "SIMILAR_TO",
+        "target": "train_shinkansen",
+        "description": "Both are pioneering high-speed rail systems."
+      },
+      {
+        "type": "SIMILAR_TO",
+        "target": "train_ice",
+        "description": "European high-speed rail competitors."
+      },
+      {
+        "type": "COMPETES_WITH",
+        "target": "plane_airbus_a350",
+        "description": "Competes with air travel for medium distances."
+      }
+    ]
+  },
+  {
+    "id": "train_ice",
+    "title": "ICE (InterCity Express)",
+    "summary": "Germany's high-speed train network connecting major cities at speeds up to 300 km/h with advanced comfort features.",
+    "source_url": "https://www.bahn.de/en/fahrzeuge/ice",
+    "tags": [
+      "train",
+      "high-speed",
+      "german",
+      "rail",
+      "comfort"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "High-speed rail under transportation."
+      },
+      {
+        "type": "SIMILAR_TO",
+        "target": "train_shinkansen",
+        "description": "European counterpart to Japanese high-speed rail."
+      },
+      {
+        "type": "SIMILAR_TO",
+        "target": "train_tgv",
+        "description": "European high-speed rail competitors."
+      },
+      {
+        "type": "SERVES",
+        "target": "car_porsche_911",
+        "description": "ICE serves cities where Porsche is headquartered."
+      }
+    ]
+  },
+  {
+    "id": "train_maglev",
+    "title": "Maglev Train",
+    "summary": "Magnetic levitation train using magnetic repulsion for frictionless travel, reaching speeds over 430 km/h in Shanghai.",
+    "source_url": "https://www.smtdc.com/en/",
+    "tags": [
+      "train",
+      "maglev",
+      "magnetic",
+      "futuristic",
+      "frictionless"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "Advanced rail technology under transportation."
+      },
+      {
+        "type": "INFLUENCED_BY",
+        "target": "train_shinkansen",
+        "description": "Built upon high-speed rail technology pioneered by Shinkansen."
+      },
+      {
+        "type": "REVOLUTIONARY",
+        "target": "car_tesla_model_s",
+        "description": "Both represent revolutionary transportation technology."
+      }
+    ]
+  },
+  {
+    "id": "plane_boeing_787",
+    "title": "Boeing 787 Dreamliner",
+    "summary": "Revolutionary composite aircraft offering 20% fuel efficiency and enhanced passenger comfort on long-haul routes.",
+    "source_url": "https://www.boeing.com/commercial/787/",
+    "tags": [
+      "aircraft",
+      "boeing",
+      "composite",
+      "efficient",
+      "long-haul"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "Commercial aircraft under transportation."
+      },
+      {
+        "type": "COMPETES_WITH",
+        "target": "plane_airbus_a350",
+        "description": "Direct competitors in the wide-body market."
+      },
+      {
+        "type": "REPLACES",
+        "target": "plane_concorde",
+        "description": "Modern efficient aircraft replacing supersonic travel."
+      },
+      {
+        "type": "CONNECTS",
+        "target": "movie_parasite",
+        "description": "Connects to international destinations like Korea."
+      }
+    ]
+  },
+  {
+    "id": "plane_airbus_a350",
+    "title": "Airbus A350 XWB",
+    "summary": "Advanced twin-engine wide-body aircraft with 25% fuel efficiency and carbon fiber construction for long-range flights.",
+    "source_url": "https://www.airbus.com/en/commercial/a350",
+    "tags": [
+      "aircraft",
+      "airbus",
+      "composite",
+      "efficient",
+      "long-range"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "Commercial aircraft under transportation."
+      },
+      {
+        "type": "COMPETES_WITH",
+        "target": "plane_boeing_787",
+        "description": "Direct competitors in the wide-body market."
+      },
+      {
+        "type": "EUROPEAN",
+        "target": "train_tgv",
+        "description": "Both represent European transportation excellence."
+      },
+      {
+        "type": "CONNECTS",
+        "target": "music_adele",
+        "description": "Connects to international music destinations."
+      }
+    ]
+  },
+  {
+    "id": "plane_concorde",
+    "title": "Concorde Supersonic Transport",
+    "summary": "Iconic supersonic passenger aircraft that cruised at Mach 2.04, cutting transatlantic flight times in half.",
+    "source_url": "https://www.concordesst.com/",
+    "tags": [
+      "aircraft",
+      "supersonic",
+      "concorde",
+      "luxury",
+      "historic"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "Historic aircraft under transportation."
+      },
+      {
+        "type": "REPLACED_BY",
+        "target": "plane_boeing_787",
+        "description": "Replaced by more efficient subsonic aircraft."
+      },
+      {
+        "type": "LUXURY",
+        "target": "car_lucid_air",
+        "description": "Both represent luxury transportation."
+      },
+      {
+        "type": "FRENCH_BRITISH",
+        "target": "movie_spirited_away",
+        "description": "International collaboration like animated films."
+      }
+    ]
+  },
+  {
+    "id": "ship_titanic",
+    "title": "RMS Titanic",
+    "summary": "Legendary ocean liner that sank in 1912, becoming one of history's most famous maritime disasters and cultural touchstones.",
+    "source_url": "https://www.britannica.com/topic/Titanic",
+    "tags": [
+      "ship",
+      "ocean-liner",
+      "historic",
+      "maritime",
+      "famous"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "Historic ship under transportation."
+      },
+      {
+        "type": "SIMILAR_TO",
+        "target": "ship_queen_mary",
+        "description": "Both are famous ocean liners."
+      },
+      {
+        "type": "INSPIRED",
+        "target": "movie_titanic",
+        "description": "Inspired the blockbuster film."
+      },
+      {
+        "type": "MARITIME",
+        "target": "submarine_nuclear",
+        "description": "Both operate in maritime environments."
+      }
+    ]
+  },
+  {
+    "id": "ship_queen_mary",
+    "title": "RMS Queen Mary",
+    "summary": "Elegant ocean liner that served as a luxury passenger ship and WWII troop transport, now preserved as a floating hotel.",
+    "source_url": "https://www.queenmary.com/",
+    "tags": [
+      "ship",
+      "ocean-liner",
+      "luxury",
+      "historic",
+      "preserved"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "Historic ship under transportation."
+      },
+      {
+        "type": "SIMILAR_TO",
+        "target": "ship_titanic",
+        "description": "Both are famous ocean liners from the golden age."
+      },
+      {
+        "type": "LUXURY",
+        "target": "car_lucid_air",
+        "description": "Both represent luxury transportation."
+      },
+      {
+        "type": "BRITISH",
+        "target": "music_ed_sheeran",
+        "description": "Both are British cultural icons."
+      }
+    ]
+  },
+  {
+    "id": "submarine_nuclear",
+    "title": "Nuclear Submarine",
+    "summary": "Advanced underwater vessel powered by nuclear reactors, capable of remaining submerged for months and circumnavigating the globe.",
+    "source_url": "https://www.navy.mil/",
+    "tags": [
+      "submarine",
+      "nuclear",
+      "underwater",
+      "military",
+      "technology"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "Maritime vessel under transportation."
+      },
+      {
+        "type": "MARITIME",
+        "target": "ship_titanic",
+        "description": "Both operate in maritime environments."
+      },
+      {
+        "type": "ADVANCED_TECH",
+        "target": "train_maglev",
+        "description": "Both represent advanced transportation technology."
+      },
+      {
+        "type": "STEALTH",
+        "target": "movie_matrix",
+        "description": "Both involve stealth and hidden operations."
+      }
+    ]
+  },
+  {
+    "id": "tag_transportation_rail",
+    "title": "Rail Transportation",
+    "summary": "Trains and railway systems for passenger and freight transport, from high-speed rail to metropolitan networks.",
+    "source_url": "https://www.uic.org/",
+    "tags": [
+      "transportation",
+      "rail",
+      "trains",
+      "infrastructure"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "Rail category under transportation."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "train_shinkansen",
+        "description": "High-speed rail system."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "train_tgv",
+        "description": "French high-speed train."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "train_ice",
+        "description": "German high-speed train."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "train_maglev",
+        "description": "Magnetic levitation train."
+      }
+    ]
+  },
+  {
+    "id": "tag_transportation_aviation",
+    "title": "Aviation",
+    "summary": "Aircraft and air transportation systems including commercial airliners, private jets, and specialized aviation vehicles.",
+    "source_url": "https://www.icao.int/",
+    "tags": [
+      "transportation",
+      "aviation",
+      "aircraft",
+      "airlines"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "Aviation category under transportation."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "plane_boeing_787",
+        "description": "Modern commercial airliner."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "plane_airbus_a350",
+        "description": "European wide-body aircraft."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "plane_concorde",
+        "description": "Historic supersonic transport."
+      }
+    ]
+  },
+  {
+    "id": "tag_transportation_maritime",
+    "title": "Maritime Transportation",
+    "summary": "Ships, submarines, and water-based transportation including ocean liners, cargo vessels, and specialized maritime craft.",
+    "source_url": "https://www.imo.org/",
+    "tags": [
+      "transportation",
+      "maritime",
+      "shipping",
+      "vessels"
+    ],
+    "relations": [
+      {
+        "type": "BELONGS_TO",
+        "target": "transportation",
+        "description": "Maritime category under transportation."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "ship_titanic",
+        "description": "Historic ocean liner."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "ship_queen_mary",
+        "description": "Preserved luxury liner."
+      },
+      {
+        "type": "CATEGORIZES",
+        "target": "submarine_nuclear",
+        "description": "Advanced underwater vessel."
+      }
+    ]
+  }
+]
